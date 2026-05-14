@@ -1,0 +1,32 @@
+; Topology file for EBA/water(sol)
+
+[ defaults ]
+; nbfunc  comb-rule  gen-pairs  fudgeLJ  fudgeQQ
+1         3          yes        0.5      0.5
+
+[ atomtypes ]
+; name    at.num   mass         charge  ptype  sigma      epsilon
+opls_135   6      12.010780    0.0     A      0.35       0.276144
+opls_136   6      12.010780    0.0     A      0.35       0.276144
+opls_137   6      12.010780    0.0     A      0.35       0.276144
+opls_140   1       1.007947    0.0     A      0.25       0.12552
+opls_143   6      12.010780    0.0     A      0.355      0.317984
+opls_144   1       1.007947    0.0     A      0.242      0.12552
+opls_282   1       1.007947    0.0     A      0.242      0.06276
+opls_465   6      12.010780    0.0     A      0.375      0.43932
+opls_466   8      15.999430    0.0     A      0.296      0.87864
+opls_467   8      15.999430    0.0     A      0.300      0.71128
+opls_469   1       1.007947    0.0     A      0.242      0.06276
+opls_490   6      12.010780    0.0     A      0.35       0.276144
+OW         8      15.999430   -0.8476  A      0.316557   0.650194
+HW         1       1.007947    0.4238  A      0.0        0.0
+
+;#include "eba_single_chain.itp"
+;#include "water_single.itp"
+
+[ system ]
+EBA_Water
+
+[ molecules ]
+EBA         146
+SOL         23

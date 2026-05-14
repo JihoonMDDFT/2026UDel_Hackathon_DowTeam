@@ -1,0 +1,31 @@
+; Topology file for PE/PEG/water(sol)
+
+[ defaults ]
+; nbfunc  comb-rule  gen-pairs  fudgeLJ  fudgeQQ
+1         3          yes        0.5      0.5
+
+[ atomtypes ]
+; name    at.num   mass         charge  ptype  sigma      epsilon
+opls_136   6      12.010780    0.0     A      0.35       0.276144
+opls_135   6      12.010780    0.0     A      0.35       0.276144
+opls_140   1       1.007947    0.0     A      0.25       0.12552
+opls_182   6      12.010780    0.0     A      0.35       0.276144
+opls_157   6      12.010780    0.0     A      0.35       0.276144
+opls_154   8      15.999430    0.0     A      0.312      0.71128
+opls_185   1       1.007947    0.0     A      0.25       0.12552
+opls_180   8      15.999430    0.0     A      0.29       0.58576
+opls_155   1       1.007947    0.0     A      1.0        0.0
+OW         8      15.999430   -0.8476  A      0.316557   0.650194
+HW         1       1.007947    0.4238  A      0.0        0.0
+
+;#include "pe_dp100.itp"
+;#include "peg_dp23.itp"
+;#include "water_single.itp"
+
+[ system ]
+PE_PEG_Water
+
+[ molecules ]
+PE          146
+PEG         1
+SOL         23
